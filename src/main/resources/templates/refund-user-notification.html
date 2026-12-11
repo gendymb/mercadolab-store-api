@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Confirmación de Reembolso</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+        table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+        img { -ms-interpolation-mode: bicubic; border: 0; height: auto; outline: none; }
+
+        body {
+            margin: 0 !important;
+            padding: 0 !important;
+            background-color: #fef7ed;
+            font-family: 'Inter', Arial, sans-serif;
+            color: #374151;
+        }
+    </style>
+</head>
+
+<body>
+<table width="100%" cellpadding="0" cellspacing="0">
+    <tr>
+        <td align="center" style="padding: 40px 20px;">
+            <table width="100%" style="max-width: 500px;">
+
+                <!-- Header -->
+                <tr>
+                    <td align="center" style="padding-bottom: 30px;">
+                        <div style="display: inline-block; background-color: #ea580c; color: white; font-weight: 700; font-size: 24px; padding: 12px 24px; border-radius: 8px;">
+                            <span>✅</span>
+                            <span style="margin-left: 8px;">[[${appName}]]</span>
+                        </div>
+                    </td>
+                </tr>
+
+                <!-- Content -->
+                <tr>
+                    <td bgcolor="#ffffff" style="padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+
+                        <h2 style="margin: 0 0 20px 0; font-size: 24px; font-weight: 600;">
+                            Confirmación de reembolso
+                        </h2>
+
+                        <p style="font-size: 16px; margin-bottom: 20px;">
+                            Estimado/a <strong>[[${userName}]]</strong>,
+                        </p>
+
+                        <p style="font-size: 16px; margin-bottom: 20px;">
+                            Le informamos que ha recibido un <strong>reembolso</strong> en su cuenta de <strong>[[${appName}]]</strong>.
+                        </p>
+
+                        <p style="font-size: 16px; margin-bottom: 15px;">
+                            <strong>Detalles del reembolso:</strong>
+                        </p>
+
+                        <div style="padding-left: 20px; margin-bottom: 20px;">
+                            <p style="margin: 0 0 8px 0;">
+                                <strong>Monto:</strong>
+                                <span style="font-weight: 700; font-size: 18px; color: #16a34a;">[[${amount}]]</span>
+                            </p>
+
+                            <p style="margin: 0;">
+                                <strong>Fecha:</strong> [[${timestamp}]]
+                            </p>
+                        </div>
+
+                        <p style="font-size: 14px; color: #6b7280; text-align: center; margin-top: 30px;">
+                            Gracias por usar nuestros servicios.
+                        </p>
+
+                    </td>
+                </tr>
+
+                <!-- Footer -->
+                <tr>
+                    <td align="center" style="padding-top: 30px;">
+                        <p style="font-size: 12px; color: #6b7280;">
+                            © MercadoLab — Notificación automática.
+                        </p>
+                    </td>
+                </tr>
+
+            </table>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
+

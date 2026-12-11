@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notificación de Reembolso</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos básicos para compatibilidad con clientes de correo */
+        body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+        table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+        img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+        body { height: 100% !important; margin: 0 !important; padding: 0 !important; width: 100% !important; }
+        a[x-apple-data-detectors] {
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+    </style>
+</head>
+<body style="margin: 0 !important; padding: 0 !important; background-color: #fef7ed; font-family: 'Inter', Arial, sans-serif; color: #374151;">
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+    <tr>
+        <td bgcolor="#fef7ed" align="center" style="padding: 40px 20px;">
+            <table border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 500px;">
+                <!-- Cabecera -->
+                <tr>
+                    <td align="center" style="padding-bottom: 30px;">
+                        <div style="display: inline-block; background-color: #ea580c; color: white; font-weight: 700; font-size: 24px; padding: 12px 24px; border-radius: 8px;">
+                            <span style="vertical-align: middle;">💰</span>
+                            <span style="vertical-align: middle; margin-left: 8px;">[[${appName}]]</span>
+                        </div>
+                    </td>
+                </tr>
+
+                <!-- Contenido principal -->
+                <tr>
+                    <td bgcolor="#ffffff" style="padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);">
+                        <h2 style="color: #374151; font-size: 24px; font-weight: 600; margin: 0 0 20px 0;">Notificación de reembolso realizado</h2>
+
+                        <p style="color: #374151; font-size: 16px; line-height: 1.5; margin: 0 0 20px 0;">
+                            Estimado Gerente <strong style="font-weight: 600;">[[${managerName}]]</strong>,
+                        </p>
+
+                        <p style="color: #374151; font-size: 16px; line-height: 1.5; margin: 0 0 20px 0;">
+                            Se ha realizado un <strong style="font-weight: 600;">reembolso</strong> a un usuario de la plataforma <strong style="font-weight: 600;">[[${appName}]]</strong>.
+                        </p>
+
+                        <p style="color: #374151; font-size: 16px; line-height: 1.5; margin: 0 0 15px 0;">
+                            <strong style="font-weight: 600;">Detalles del reembolso:</strong>
+                        </p>
+
+                        <!-- Usamos párrafos en lugar de una lista (<ul>) para mayor compatibilidad -->
+                        <div style="padding-left: 20px; margin-bottom: 20px;">
+                            <p style="color: #374151; font-size: 15px; line-height: 1.6; margin: 0 0 8px 0;">
+                                <strong style="font-weight: 600;">Usuario reembolsado:</strong> [[${refundedUserName}]]
+                            </p>
+                            <p style="color: #374151; font-size: 15px; line-height: 1.6; margin: 0 0 8px 0;">
+                                <strong style="font-weight: 600;">Monto:</strong>
+                                <span style="font-weight: 700; font-size: 18px; color: #ea580c;">[[${amount}]]</span>
+                            </p>
+                            <p style="color: #374151; font-size: 15px; line-height: 1.6; margin: 0;">
+                                <strong style="font-weight: 600;">Fecha:</strong> [[${timestamp}]]
+                            </p>
+                        </div>
+
+                        <p style="color: #6b7280; font-size: 14px; line-height: 1.5; margin: 30px 0 0 0; text-align: center;">
+                            Este correo es únicamente informativo.
+                        </p>
+                    </td>
+                </tr>
+
+                <!-- Pie de página -->
+                <tr>
+                    <td align="center" style="padding-top: 30px;">
+                        <p style="color: #6b7280; font-size: 12px; margin: 0;">
+                            © 2025 MercadoLab. Todos los derechos reservados.
+                        </p>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
